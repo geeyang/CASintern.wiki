@@ -35,3 +35,5 @@ slack界面左边对话栏todobot里有所有被安排做的工作;
 
 /apps 在slack direction中搜索app；
 /dm或/msg 加名字加内容快速发送消息 
+
+/star把该对话标星；（标星后显示you unstarred **,取消后显示you starred **，什么鬼）
