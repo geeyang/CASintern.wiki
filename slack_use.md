@@ -32,3 +32,5 @@ slack界面左边对话栏todobot里有所有被安排做的工作;
 /invite @gyang在某channel中邀请某人；
 /open或/join 加入某channel；
 /who显示此channel中的所有用户；
+
+/apps 在slack direction中搜索app；
