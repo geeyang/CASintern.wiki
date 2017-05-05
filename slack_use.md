@@ -34,3 +34,4 @@ slack界面左边对话栏todobot里有所有被安排做的工作;
 /who显示此channel中的所有用户；
 
 /apps 在slack direction中搜索app；
+/dm或/msg 加名字加内容快速发送消息 
