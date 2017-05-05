@@ -1,9 +1,8 @@
-/todo
-查询待办项;
+/todo和/mytodo
+安排待办项；
+/todo @other为别人设置待办项；
 slack界面左边对话栏todobot里有所有被安排做的工作;
 输入list可以得到待办列表;
-
-/mytodo
 给自己安排待办事项，/mytodo ...;
 输入/mytodo list，查看自己的待办事项;
 
