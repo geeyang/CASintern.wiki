@@ -25,6 +25,9 @@ slack界面左边对话栏todobot里有所有被安排做的工作;
 取消duo:
 /todo duo T*** never;
 
+任务提醒：
+/remind [@someone or #channel] [what] [when]；
+
 /away显示离开状态，取消离开状态（回到active）；
 /dnd显示勿扰状态，取消勿扰状态；
 
